@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- padding properties assignment -->
+    <h1>Padding properties </h1>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .text1 {
+        color: red;
+        border:5px dotted  rgb(1, 1, 15);
+        /* margin */
+        margin-top: 80px;
+        margin-left:50px ;
+        margin-bottom:50px ;
+        margin-right:50px ;
+        /* padding */
+        padding-top: 50px;
+        padding-left:50px;
+        padding-bottom:50px  ;
+        padding-right:50px  ;
+        background-color: #FF69B4;
+        border-radius: 40px ;
+
+    }
+    .text2{
+        color: cornflowerblue;
+        border: 5px solid black;
+        margin-top: 80px ;
+        margin-bottom:50px  ;
+        margin-left:50px ;
+        margin-right:50px ;
+        /* padding */
+        padding-top:50px ;
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-bottom: 50px;
+        /* boaders */
+        border-radius: 40px;
+        border-color: rgb(255, 0, 140);
+        background-color: crimson;
+    }
+    .text3{
+        color: blueviolet;
+        margin-top:40px ;
+        margin-bottom:40px ;
+        margin-left:40px ;
+        margin-right:40px ;
+        /* padding */
+        padding-top:80px ;
+        padding-bottom:50px ;
+        padding-left:50px ;
+        padding-right:50px ;
+        /* border */
+        border: dotted gray;
+        border-radius: 40px;
+        background-color: #FF69B4;
+    }
+    .text4{
+        color: rgb(66, 210, 30);
+        margin-top:40px ;
+        margin-bottom:40px ;
+        margin-left:40px ;
+        margin-right:40px ;
+        /* padding */
+        padding-top:80px  ;
+        padding-bottom:50px ;
+        padding-left:50px ;
+        padding-right:50px ;
+        /* borders */
+        border: solid yellow;
+        border-radius: 40px ;
+        background-color: rgb(87, 54, 30) ;
+    }
+    .text5{
+        color: coral;
+         margin-top:40px ;
+        margin-bottom:40px ;
+        margin-left:40px ;
+        margin-right:40px ;
+        /* padding */
+        padding-top:80px  ;
+        padding-bottom:50px ;
+        padding-left:50px ;
+        padding-right:50px ;
+        /* borders */
+        border: solid magenta;
+        border-radius: 40px ;
+        background-color: aqua;
+    }
+    .text6{
+        color: crimson;
+    }
+    </style>
+</head>
+<body>
+    <p class="text1">
+       when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don't know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don't deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render "..." to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes/lagging might occur.   
+    </p>
+    <br>
+    <p class="text2">
+        when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don  know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don  deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render  to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes  might occur.
+</p>
+    <br>
+    <br>
+
+    <p class="text3">
+when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don't know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don't deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render "..." to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes/lagging might occur.
+    </p>
+
+    <br>
+    <br>
+
+    <p class="text4">
+when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don't know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don't deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render "..." to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes/lagging might occur.
+    </p>
+    <br>
+    <br>
+
+    <p class="text5">
+when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don't know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don't deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render "..." to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes/lagging might occur.
+    </p>
+    <br>
+    <br>
+
+    <p class="text6">
+        when there is a large line, and word wrapping is off, we must paint the entire line since we cannot virtualize it because we didn't implement the Unicode layouting rules in JS (i.e. we don't know where bi-di text is, how the viewport intersects with the text, etc. etc.)
+if the line is very large, this will cause freezes, depending on the line size. Browsers don't deal well with dumping a lot of dom nodes / text for a line.
+in the case of such files (which are dominated by long lines), we forcefully go to word wrap on and an explicit user gesture is needed to turn off word wrap.
+additionally, we stop rendering a line after 10k characters and render "..." to indicate that there is more text. The cursor and all editing operations function normally on the extra characters, but they do not get rendered.
+the current recommendation is to turn on word wrapping if the intent is to edit past the 10k limit or change the limit via the "hidden" setting "editor.stopRenderingLineAfter" which is equal to 10000 by default, but which can be changed to -1 to never stop rendering. But then freezes/lagging might occur.
+    </p>
+</body>
+</html>

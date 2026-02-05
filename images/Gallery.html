@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image gallary</title>
+    <!-- Google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<style>
+    body{
+          font-family: "Poppins", sans-serif;
+          font-weight: 500;
+          font-style: normal;
+          background-color: gray;
+          margin: 0;
+          padding: 20px;
+    }
+
+    h1{
+        text-align: center;
+    }
+    .Gallery{
+        display: grid;
+        grid-template-columns: repeat(3 , 1fr);
+        gap: auto ;
+        max-width: 800px; 
+        margin: auto ;
+    }
+    img{
+        width: 100% ;
+        margin: 10px;
+        height: 200px ;
+        object-fit: cover;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    img:hover{
+        transform: scale(1.05);
+    }
+
+
+    
+</style>
+<body>
+    <h1>This is a simple HTML and CSS Gallery</h1>
+    <div>
+        <!-- table -->
+         <p>div is a container that groups elements together</p>
+    </div>
+
+<!-- image Gallery -->
+ 
+<div class="Gallery">
+
+    <img src="./pexels-andrei-l-335499537-31145380.jpg" alt="">
+    <img src="./pexels-bylukemiller-14667467.jpg" alt="">
+    <img src="./pexels-jacobmooreimages-12330353.jpg" alt="">
+    <img src="./pexels-lynxexotics-15085605.jpg" alt="">
+    <img src="./pexels-qliff-sloth-486662502-31180431.jpg" alt="">
+    <img src="./pexels-quentin-martinez-2147503099-30685282.jpg" alt="">
+    <img src="./pexels-yanic-dammann-443942459-34285245.jpg" alt="">
+</div>
+
+
+
+</div>
+</body>
+</html>

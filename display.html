@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css Display</title>
+    <link rel="stylesheet" href="./display.css" />
+    <link
+      rel="shortcut icon"
+      href="./images/pexels-bylukemiller-14667467.jpg"
+      type="image/x-icon"
+    />
+    <style>
+      p {
+        background-color: blue;
+        padding: 10px;
+      }
+      span {
+        background-color: grey;
+        padding: 10px;
+        color: green;
+        border: 1px solid black;
+      }
+      .box1 {
+        display:none
+      }
+      .box2 {
+        display:block
+      }
+      .box3 {
+        display:flex
+      }
+      .box4 {
+        display:grid
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Display Properties</h1>
+    <div>
+      <h2>Display: none</h2>
+      <p class="box1">
+        <span>Text 1</span>
+        <span>Text 2</span>
+        <span>Text 3</span>
+      </p>
+    </div>
+    <div>
+      <h2>Display: block</h2>
+      <p class="box2">
+        <span>Text 1</span>
+        <span>Text 2</span>
+        <span>Text 3</span>
+      </p>
+    </div>
+    <div>
+      <h2>Display: flex</h2>
+      <p class="box3">
+        <span>Text 1</span>
+        <span>Text 2</span>
+        <span>Text 3</span>
+      </p>
+    </div>
+    <div>
+      <h2>Display: grid</h2>
+      <p class="box4">
+        <span>Text 1</span>
+        <span>Text 2</span>
+        <span>Text 3</span>
+      </p>
+    </div>
+  </body>
+</html>

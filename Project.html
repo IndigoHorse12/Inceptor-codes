@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project one</title>
+    <style>
+      h1 {
+        text-align: center;
+        padding-bottom: 5px;
+        color: aqua;
+        font-family:
+          "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+          Arial, sans-serif;
+      }
+      label {
+        display: block;
+      }
+      .container{
+        padding-top: 45px;
+        color: rgb(199, 0, 182);
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        font-weight: 300;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+      }
+      .teachingmode {
+        display: flex;
+      }
+      button {
+        background-color: rgb(5, 153, 50);
+        cursor: pointer;
+      }
+      body {
+        background: url(./images/pexels-karim-phenix-549220314-35621370.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      input[type="text"],
+      button {
+        border-radius: 40px;
+      }
+      input[type="number"] {
+        border-radius: 40px;
+      }
+      footer {
+        text-align: center;
+
+        left: 0;
+        background-color: rgb(0, 0, 0);
+        color: aliceblue;
+        bottom: 0;
+        width: 100%;
+        position: fixed;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>PROJECT FORM</h1>
+    <div class="container">
+      <form action="">
+        <label for="Firstname">FIRST NAME</label>
+        <input type="text" />
+        <br />
+        <br />
+        <label for="Course">COURSE</label>
+        <select name="" id="">
+          <option value="">Web Design</option>
+          <option value="">Cyber security</option>
+          <option value="">CMRT</option>
+          <option value="">Graphic Design</option>
+          <option value="">Web Development</option>
+        </select>
+        <br />
+        <br />
+        <label for="">PHONE NUMBER</label>
+        <input type="number" />
+        <br />
+        <br />
+        <div class="teachingmode">
+          <br />
+          <label for="">Prefered teaching mode</label>
+          <br />
+          <input type="checkbox" />
+          <label for="">One on One</label>
+          <br />
+          <input type="checkbox" />
+          <label for="">online class</label>
+        </div>
+        <br />
+
+        <button>Submit</button>
+      </form>
+    </div>
+
+    <footer>
+      <p>@ 2025 SEAN CRIPTICS</p>
+    </footer>
+  </body>
+</html>
